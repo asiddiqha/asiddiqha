@@ -10,7 +10,7 @@ I spent 5 years at HARMAN supporting Mercedes-Benz R&D, where I owned the monthl
 |---|---|
 | [spare-parts-demand-forecasting](https://github.com/asiddiqha/spare-parts-demand-forecasting) | Intermittent demand, Croston-SBA vs gradient boosting, backtested stocking rule |
 | [rainfall-time-series-forecasting](https://github.com/asiddiqha/rainfall-time-series-forecasting) | SARIMA vs gradient boosting against seasonal baselines, forecast ranges |
-| [earthquake-damage-prediction](https://github.com/asiddiqha/earthquake-damage-prediction) | Multi-class classification with high-cardinality features |
+| [earthquake-damage-prediction](https://github.com/asiddiqha/earthquake-damage-prediction) | Classification with high-cardinality features |
 | [smartcart-customer-segmentation](https://github.com/asiddiqha/smartcart-customer-segmentation) | K-Means, PCA and cluster validation for customer segments |
 | [homemade-food-business-analytics](https://github.com/asiddiqha/homemade-food-business-analytics) | Freelance case study: retention, demand forecasting, production planning |
 | [generative-ai-engineering](https://github.com/asiddiqha/generative-ai-engineering) | RAG with reranking, LLM evaluation with Opik, LLM security |
